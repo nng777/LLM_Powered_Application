@@ -3,7 +3,7 @@ import os
 import json
 
 def ask_gemini(question):
-    MODEL = "gemini-1.5-flash"
+    MODEL = "gemini-2.0-flash"
     API_KEY = os.environ.get("GEMINI_API_KEY")  # Make sure you've set this in your environment
     API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={API_KEY}"
 
